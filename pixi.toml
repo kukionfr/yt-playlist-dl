@@ -1,0 +1,12 @@
+[workspace]
+channels = ["conda-forge"]
+name = "yt-playlist-dl"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+download = "bash download.sh"
+
+[dependencies]
+yt-dlp = ">=2026.3.17,<2027"
+ffmpeg = ">=8.1.1,<9"

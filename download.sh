@@ -16,6 +16,7 @@ OUTPUT_DIR="${2:-downloads}"
 mkdir -p "$OUTPUT_DIR"
 
 yt-dlp \
+  --no-check-certificate \
   --extract-audio \
   --audio-format mp3 \
   --audio-quality 0 \
